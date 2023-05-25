@@ -16,21 +16,24 @@
   * ...
   * 도쿄
   * 삿뽀로
-- 먹거리
+- 도쿄 시내 관광
+  * 아키아바라 유니클로 (최대매장)
+  * 
+- 삿포로 시외 활동
+  * 온천 - 조잔케이 온천마을
+    * 
+- 삿포로 먹거리
   * 삿포로 된장 라면 
   * 수프카레 - 
   * 해산물덮밥 (아침, 점심초반만 운영) - 수산물시장 주변 (중앙도매시장 니주욘켄역, 니조시장 오오도오리공원)
   * 해산물 이자카야, 로바타야키 (고기구이) 
-  * 
-- 도쿄 시내 관광
-  * 아키아바라 유니클로 (최대매장)
   * 
 - 삿포로 시내 활동
   * 삿포로 텔레비젼타워에서 야경
   * 홋카이도대학 교정 1시간
   * 하츠지가오카 전망대
   * 디저트 거리 (오도오리 근처), 키타카로 , 롯카테이 
-- 활동
+- 삿포로 활동
   * [■1. 야경을 만끽하자.](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor1)
   * [■2. 유키지루시파라에서 즐기는 최고의 아이스크림](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor2)
   * [■3. 오도리공원에서 힐링 타임](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor3)
