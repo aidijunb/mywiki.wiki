@@ -19,15 +19,18 @@
 - 도쿄 시내 관광
   * 아키아바라 유니클로 (최대매장)
   * 
-- 삿포로 시외 활동
-  * 온천 - 조잔케이 온천마을
-  * 북부 - 아사히카와 
 - 삿포로 먹거리
   * 삿포로 된장 라면, 홋카이도 삿포로시 주오구 미나미 3조 히가시 1초메 니조시장 안
-  * 수프카레 - 
+  * 수프카레 - 커리야콩 (대기필수, 세이슈카쿠옌마에), 메디슨만(미슐랭), 옐로우(농후한맛, 시내)
   * 해산물덮밥 (아침, 점심초반만 운영) - 수산물시장 주변 (중앙도매시장 니주욘켄역, 니조시장 오오도오리공원)
   * 해산물 이자카야, 로바타야키 (고기구이) 
+  * 디저트카페 - 시메파르페
+  * 라멘 - 미소라멘 (요코초 라면골목, 신겐, 멘야 유키카제,  
+- 삿포로 렌터카
+  * 고속도로 ETC 톨비 카드 장착 여부
   * 
+- 노보리베쓰
+  * 료칸 - 미도리노카제, 
 - 삿포로 시내 활동
   * 삿포로 텔레비젼타워에서 야경
   * 홋카이도대학 교정 1시간
@@ -54,3 +57,6 @@
   * [■18. 오쿠라야마 전망대에서 스키 점퍼의 기분을 느껴 보자](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor18)
   * [■19. 텔레비전탑에서 만나는 ‘테레비토상’ 굿즈](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor19)
   * [■20. 인기있는 삿포로 라멘을 먹어 보자](https://livejapan.com/ko/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000252/#table_of_contents_anchor20)
+- 삿포로 시외 활동
+  * 온천 - 조잔케이 온천마을
+  * 북부 - 아사히카와 
